@@ -16,9 +16,10 @@ User friendly Loan calculator
   //Compute monthly payment
   const x = Math.pow(1+calculatedInterest,calculatedPayments);
   const monthly = (principal * x * calculatedInterest) / (x-1);
+![Show Calculations](https://github.com/AnvarbeyAZE/Loan-Calculator/blob/master/img/demo.png)
 
 ![Calculating the result](https://github.com/AnvarbeyAZE/Loan-Calculator/blob/master/img/demo%202.png)
 
-![Show Calculations](https://github.com/AnvarbeyAZE/Loan-Calculator/blob/master/img/demo.png)
+
 
 
